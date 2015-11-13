@@ -1,5 +1,3 @@
-#Use Case
-
 ### Build CSV file from network ping
  
  + I run script with target network (option -H), -P (mode ping) and target filename CSV (option -o)
