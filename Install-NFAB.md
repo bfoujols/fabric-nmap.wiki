@@ -17,7 +17,7 @@
 
 4 Test nfab (version)
 
-   $ python nfab.py -v
+`   $ python nfab.py -v`
 
 Result :
 
