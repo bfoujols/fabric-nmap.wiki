@@ -2,7 +2,7 @@
 
 ### Builds Docker images from a Dockerfile
 
-    $ docker build .
+    $ docker build github.com/bfoujols/fabric-nmap
 
 Result :
 
