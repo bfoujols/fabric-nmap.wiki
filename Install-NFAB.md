@@ -15,9 +15,9 @@
     $ unzip master.zip
     $ cd fabric-nmap-master/
 
-4 Test nfab (version)
+4 Test nfab script
 
-`   $ python nfab.py -v`
+    $ python nfab.py -v
 
 Result :
 
