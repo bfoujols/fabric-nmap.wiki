@@ -16,7 +16,8 @@
     $ cd fabric-nmap-master/
 
 4. Test nfab (version)
-    $ python nfab.py -v
+
+`$ python nfab.py -v
     Script Fabric Network (use Nmap)
     VERSION  0.x.0
-    LAST_MODIFICATION  2015.xx.xx
+    LAST_MODIFICATION  2015.xx.xx`
