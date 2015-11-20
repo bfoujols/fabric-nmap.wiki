@@ -18,6 +18,9 @@
 4 Test nfab (version)
 
    $ python nfab.py -v
+
+Result :
+
     Script Fabric Network (use Nmap)
     VERSION  0.x.0
     LAST_MODIFICATION  2015.xx.xx
