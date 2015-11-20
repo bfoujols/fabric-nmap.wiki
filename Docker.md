@@ -1,6 +1,6 @@
 # Docker
 
-1. Builds Docker images from a Dockerfile
+1 Builds Docker images from a Dockerfile
 
     $ docker build github.com/bfoujols/fabric-nmap
 
@@ -13,7 +13,7 @@ Result :
     Removing intermediate container 195af09fxxxx
     Successfully built 33bbf942xxxx
 
-2. Run Docker images
+2 Run Docker images
 
     $ docker run -i -t 33bbf942xxxx
 
